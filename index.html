@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <title>California Bar Cards</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div>
+          <p class="eyebrow">FEBRUARY 2027 · YOUR STUDY SPACE</p>
+          <h1>Bar cards</h1>
+          <p class="intro">One small step at a time. You are building strong memory.</p>
+        </div>
+        <section class="daily-count" aria-label="Daily study progress">
+          <p><strong id="reviewed-today">0</strong><span> reviewed today</span></p>
+          <p><strong id="streak-count">0</strong><span> day streak</span></p>
+        </section>
+      </header>
+
+      <section class="controls" aria-label="Card controls">
+        <label for="subject-filter">Study subject</label>
+        <select id="subject-filter">
+          <option value="all">All subjects</option>
+        </select>
+        <p class="color-key"><span class="key-mbe">Green: MBE</span><span class="key-essay">Purple: California essay</span></p>
+      </section>
+
+      <p id="app-message" class="message" role="status" aria-live="polite"></p>
+
+      <section id="study-area" aria-live="polite">
+        <article id="flashcard" class="flashcard">
+          <div class="card-topline">
+            <span id="subject-tag" class="subject-tag"></span>
+            <span id="area-label" class="area-label"></span>
+          </div>
+          <button id="show-answer" class="front-face" type="button">
+            <span class="small-label">RULE NAME</span>
+            <span id="rule-name" class="rule-name"></span>
+            <span class="tap-hint">Tap to see the answer</span>
+          </button>
+          <div id="answer-face" class="answer-face" hidden>
+            <section class="answer-section">
+              <h2>Rule</h2>
+              <p id="rule-text"></p>
+            </section>
+            <section class="answer-section">
+              <h2>Why this rule exists</h2>
+              <p id="goal-text"></p>
+            </section>
+            <section class="answer-section arabic-section" lang="ar" dir="rtl">
+              <h2>القاعدة بالعربية</h2>
+              <p id="arabic-text"></p>
+            </section>
+            <section class="answer-section">
+              <h2>Memory trick</h2>
+              <p id="mnemonic-text"></p>
+            </section>
+            <section id="exceptions-section" class="answer-section" hidden>
+              <h2>Exceptions</h2>
+              <ul id="exceptions-list"></ul>
+            </section>
+            <p id="example-note" class="example-note" hidden>EXAMPLE - check against your outline</p>
+          </div>
+        </article>
+
+        <section id="review-panel" class="review-panel" hidden>
+          <p class="eyebrow">WRONG ANSWER REVIEW</p>
+          <h2>Try it once more</h2>
+          <label for="recall-rule">1. Write the rule in one sentence.</label>
+          <textarea id="recall-rule" rows="3" autocomplete="off"></textarea>
+          <label for="recall-goal">2. Write the goal of the rule.</label>
+          <textarea id="recall-goal" rows="2" autocomplete="off"></textarea>
+          <button id="compare-answer" class="primary-button" type="button">Show the correct rule and goal</button>
+          <div id="comparison" class="comparison" hidden>
+            <h3>Compare your answer</h3>
+            <p class="small-label">RULE</p>
+            <p id="compare-rule"></p>
+            <p class="small-label">GOAL</p>
+            <p id="compare-goal"></p>
+            <button id="continue-review" class="primary-button" type="button">Continue</button>
+          </div>
+        </section>
+
+        <div id="rating-buttons" class="rating-buttons" hidden>
+          <button id="still-learning" class="secondary-button" type="button">Still learning</button>
+          <button id="got-it" class="primary-button" type="button">Got it</button>
+        </div>
+        <section id="empty-state" class="empty-state" hidden></section>
+      </section>
+
+      <footer>Prepare for the bar with fun and love.</footer>
+    </main>
+  </body>
+</html>

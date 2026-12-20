@@ -1,0 +1,46 @@
+{
+  "cards": [
+    {
+      "id": "evidence-hearsay",
+      "subject": "Evidence",
+      "area": "Hearsay",
+      "ruleName": "Hearsay",
+      "rule": "Hearsay is an out-of-court statement offered to prove the truth of what it says. It is inadmissible unless an exception or exemption applies.",
+      "goal": "The rule helps the court test whether a statement is reliable when the person who made it is not testifying now.",
+      "arabic": "الإشاعة هي قول صدر خارج المحكمة ويُقدَّم لإثبات صحة مضمونه. ولا يُقبل هذا القول إلا إذا انطبق استثناء أو إعفاء.",
+      "mnemonic": "OUT: Outside court, Used for truth.",
+      "exceptions": [
+        "Some statements are defined by law as not hearsay.",
+        "Some hearsay exceptions apply even when the speaker is unavailable."
+      ],
+      "example": true
+    },
+    {
+      "id": "torts-negligence",
+      "subject": "Torts",
+      "area": "Negligence",
+      "ruleName": "Negligence elements",
+      "rule": "To prove negligence, a plaintiff must show that the defendant owed a duty, breached that duty, and that the breach was the actual and proximate cause of the plaintiff's damages.",
+      "goal": "The rule provides a fair way to decide when a person's careless conduct makes that person legally responsible for another person's harm.",
+      "arabic": "يجب على المدعي في دعوى الإهمال أن يثبت أن المدعى عليه كان عليه واجب، وأنه أخلّ بهذا الواجب، وأن هذا الإخلال سبّب ضرراً فعلياً بعلاقة سببية مباشرة ومتوقعة.",
+      "mnemonic": "D-B-C-D: Duty, Breach, Causation, Damage.",
+      "exceptions": [],
+      "example": true
+    },
+    {
+      "id": "contracts-acceptance",
+      "subject": "Contracts",
+      "area": "Formation",
+      "ruleName": "Acceptance",
+      "rule": "Acceptance is an objective expression of assent to the offer's terms, made in the manner invited or required by the offer.",
+      "goal": "The rule helps courts identify whether both parties objectively agreed to the same proposed bargain.",
+      "arabic": "القبول هو إظهار موضوعي للموافقة على شروط الإيجاب، ويجب أن يتم بالطريقة التي يطلبها الإيجاب أو يدعو إليها.",
+      "mnemonic": "AIM: Assent In the invited Manner.",
+      "exceptions": [
+        "Under the common-law mirror-image rule, a purported acceptance that changes the terms is generally a counteroffer.",
+        "For a sale of goods, the UCC may permit a definite and seasonable expression of acceptance with different or additional terms."
+      ],
+      "example": true
+    }
+  ]
+}
